@@ -1,35 +1,46 @@
-/* Tarea 1: */
-.ven-town:hover {
-    color: red;              
-    transform: scale(1.1);    /
-    cursor: pointer;          
-    transition: 0.2s;
-}
-
-/* Tarea 2: Configuración  */
-.burger-click:active {
-    color: orange;            
-    transform: translateY(2px); 
-}
-
-/* Tarea 3: Estilo de la imagen [cite: 32] */
-.img-burger {
-    max-width: 100%;          
-    border-radius: 15px;      
-    display: block;           
-    margin: 0 auto;           
-}
-
-/* Tarea 4: 
-/* Cuando el checkbox */
-#arroz-trigger:checked + .label-arroz + .titulo-hamburguesa {
-    color: green;             
+/* 1. Selector Universal: Cambia la fuente y centra todo el texto */
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    box-sizing: border-box; 
 }
 
 
-.label-arroz {
-    font-weight: bold;
-    cursor: pointer;
-    display: block;
-    margin-bottom: 10px;
+body {
+    background-color: #f4f7f6;
+    color: #333333;
+    padding: 20px;
+}
+
+
+h1 {
+    color: #FF69B4;
+    margin-bottom: 5px;
+}
+
+
+.post {
+    background-color: #ffffff;          /* Fondo */
+    border: 1px solid #e0e0e0;          /* Borde */
+    padding: 20px;                      /* Espacio interno (Padding) */
+    margin: 20px auto;                  /* Espacio externo (Margin) y centrado */
+    width: 100%;                        /* Ancho obligatorio para el margin:auto */
+    max-width: 500px;                   /* Límite de ancho para que parezca tarjeta */
+    
+    /* Punto Extra: Suavizar esquinas */
+    border-radius: 8px;                 
+}
+
+/* Estilo interno opcional para los títulos de los posts */
+.post h2 {
+    color: #FF69B4;
+    margin-top: 0;
+}
+
+/* 4. Selector por ID: Cambiar color y tamaño del mensaje final */
+#footer {
+    color: #7f8c8d;
+    font-size: 14px;
+    margin-top: 30px;
+    font-style: italic;
 }
